@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="40dp"
+    android:id="@+id/container"
+    android:background="@color/white"
+    >
+
+    <LinearLayout
+        android:id="@+id/linear_action"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:background="@drawable/bg_white"
+        >
+
+        <Button
+            android:id="@+id/btnMenu"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="3dp"
+            android:layout_marginBottom="3dp"
+            android:textSize="20dp"
+            android:gravity="center"
+            android:text="Zone bigpart"
+            android:textColor="@color/white"
+            android:background="@drawable/menubutton_blue"
+            />
+
+    </LinearLayout>
+
+</LinearLayout>

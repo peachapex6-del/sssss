@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECF0F5"
+    tools:context=".ScanActivity">
+
+    <FrameLayout
+        android:id="@+id/main_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#ECF0F5"
+            >
+
+            <!-- Header aligned to top -->
+
+            <include
+                android:id="@+id/title"
+                layout="@layout/header_detail"
+                android:layout_width="0dp"
+                android:layout_height="90dp"
+                android:layout_marginBottom="8dp"
+                android:background="@android:color/darker_gray"
+                android:orientation="horizontal"
+                android:text="Title"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_bias="0.0" />
+
+            <TextView
+                android:id="@+id/textView15"
+                android:layout_width="0dp"
+                android:layout_height="415dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/box"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.2"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/title"
+                app:layout_constraintVertical_bias="0.1" />
+
+            <TextView
+                android:id="@+id/txtVLableResult"
+                android:layout_width="0dp"
+                android:layout_height="26dp"
+                android:background="@drawable/menu_tap_blue"
+                android:text="-"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                app:layout_constraintBottom_toTopOf="@+id/textView10"
+                app:layout_constraintEnd_toEndOf="@+id/textView15"
+                app:layout_constraintHorizontal_bias="0.029"
+                app:layout_constraintStart_toStartOf="@+id/textView15"
+                app:layout_constraintTop_toTopOf="@+id/textView15"
+                app:layout_constraintVertical_bias="0.333" />
+
+            <TextView
+                android:id="@+id/textView10"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/white_box"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/textView15"
+                app:layout_constraintHorizontal_bias="0.533"
+                app:layout_constraintStart_toStartOf="@+id/textView15"
+                app:layout_constraintTop_toTopOf="@+id/textView15"
+                app:layout_constraintVertical_bias="0.100000024" />
+
+            <TextView
+                android:id="@+id/txtVLabel"
+                android:layout_width="100dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginLeft="4dp"
+                android:gravity="center"
+                android:text="Label"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="@+id/textView10"
+                app:layout_constraintStart_toStartOf="@+id/textView10"
+                app:layout_constraintTop_toTopOf="@+id/textView10" />
+
+            <EditText
+                android:id="@+id/edtxtBarcode1"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_column="0"
+                android:drawableLeft="@drawable/ic_baseline_dark_scanner_24"
+                android:focusable="true"
+                app:layout_constraintBottom_toBottomOf="@+id/txtVTotalLabel"
+                app:layout_constraintEnd_toEndOf="@+id/textView10"
+                app:layout_constraintHorizontal_bias="0.59"
+                app:layout_constraintStart_toStartOf="@+id/textView10"
+                app:layout_constraintTop_toBottomOf="@+id/txtVLabel"
+                app:layout_constraintVertical_bias="0.01" />
+
+            <TextView
+                android:id="@+id/txtVBarcodeLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:gravity="center"
+                android:text="Label: -"
+                android:textColor="@color/black_overlay"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/textView10"
+                app:layout_constraintEnd_toEndOf="@+id/textView10"
+                app:layout_constraintStart_toStartOf="@+id/textView10"
+                app:layout_constraintTop_toBottomOf="@+id/edtxtBarcode1"
+                app:layout_constraintVertical_bias="0.01" />
+
+            <TextView
+                android:id="@+id/txtVTotalLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="-"
+                android:textColor="#3F51B5"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/btnClear"
+                app:layout_constraintEnd_toEndOf="@+id/textView10"
+                app:layout_constraintHorizontal_bias="0.493"
+                app:layout_constraintStart_toStartOf="@+id/textView10"
+                app:layout_constraintTop_toBottomOf="@+id/txtVBarcodeLabel"
+                app:layout_constraintVertical_bias="0.2" />
+
+            <Button
+                android:id="@+id/btnClear"
+                android:layout_width="90dp"
+                android:layout_height="35dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="4dp"
+                android:layout_marginBottom="4dp"
+                android:drawableLeft="@drawable/ic_baseline_sync_24"
+                android:orientation="vertical"
+                android:text="Clear"
+                android:textColor="@color/white"
+                android:textSize="11dp"
+                app:backgroundTint="#FF5722"
+                app:layout_constraintBottom_toBottomOf="@+id/textView10"
+                app:layout_constraintEnd_toEndOf="@+id/textView10"
+                app:layout_constraintHorizontal_bias="0.496"
+                app:layout_constraintStart_toStartOf="@+id/textView10"
+                app:layout_constraintTop_toBottomOf="@+id/txtVTotalLabel"
+                app:layout_constraintVertical_bias="0.877" />
+
+            <FrameLayout
+            android:id="@+id/kanban_container"
+            android:layout_width="0dp"
+            android:layout_height="180dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/white_box"
+            app:layout_constraintBottom_toBottomOf="@+id/textView15"
+            app:layout_constraintEnd_toEndOf="@+id/textView15"
+            app:layout_constraintHorizontal_bias="0.533"
+            app:layout_constraintStart_toStartOf="@+id/textView15"
+            app:layout_constraintTop_toBottomOf="@+id/textView10"
+            app:layout_constraintVertical_bias="0.06999999"
+            >
+
+                <!--   Kanban-->
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/kanban_constraint"
+                android:layout_width="match_parent"
+                android:layout_height="160dp">
+
+            <TextView
+                android:id="@+id/textVKanban"
+                android:layout_width="0dp"
+                android:layout_height="160dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/white_box"
+                app:layout_constraintBottom_toBottomOf="@+id/kanban_constraint"
+                app:layout_constraintEnd_toEndOf="@+id/kanban_constraint"
+                app:layout_constraintHorizontal_bias="0.533"
+                app:layout_constraintStart_toStartOf="@+id/kanban_constraint"
+                app:layout_constraintVertical_bias="0.06999999"
+                />
+
+                <TextView
+                    android:layout_width="100dp"
+                    android:layout_height="20dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginLeft="4dp"
+                    android:gravity="center"
+                    android:text="Kanban"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="@+id/textVKanban"
+                    app:layout_constraintStart_toStartOf="@+id/textVKanban"
+                    app:layout_constraintTop_toTopOf="@+id/textVKanban" />
+
+                <EditText
+                    android:id="@+id/edtxtBarcode2"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_column="0"
+                    android:drawableLeft="@drawable/ic_baseline_dark_scanner_24"
+                    android:focusable="true"
+                    app:layout_constraintBottom_toBottomOf="@+id/textVKanban"
+                    app:layout_constraintEnd_toEndOf="@+id/textVKanban"
+                    app:layout_constraintHorizontal_bias="0.0"
+                    app:layout_constraintStart_toStartOf="@+id/textVKanban"
+                    app:layout_constraintTop_toTopOf="@+id/textVKanban"
+                    app:layout_constraintVertical_bias="0.153" />
+
+
+                    <TextView
+                        android:id="@+id/txtVBarcodeKanban"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:gravity="center"
+                        android:text="Kanban: -"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:textColor="@color/black_overlay"
+                        app:layout_constraintBottom_toBottomOf="@+id/textVKanban"
+                        app:layout_constraintEnd_toEndOf="@+id/textVKanban"
+                        app:layout_constraintStart_toStartOf="@+id/textVKanban"
+                        app:layout_constraintTop_toBottomOf="@+id/edtxtBarcode2"
+                        app:layout_constraintVertical_bias="0.139" />
+
+                    <TextView
+                    android:id="@+id/txtVTotalKanban"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:gravity="center"
+                    android:text="-"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:textColor="@color/red"
+                    app:layout_constraintBottom_toBottomOf="@+id/textVKanban"
+                    app:layout_constraintEnd_toEndOf="@+id/textVKanban"
+                    app:layout_constraintHorizontal_bias="0.502"
+                    app:layout_constraintStart_toStartOf="@+id/textVKanban"
+                    app:layout_constraintTop_toBottomOf="@+id/edtxtBarcode2" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </FrameLayout>
+
+            <!-- footer -->
+            <LinearLayout
+                android:id="@+id/footer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TableRow
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center">
+
+                        <Button
+                            android:id="@+id/btnBack"
+                            android:layout_width="110dp"
+                            android:layout_height="46dp"
+                            android:layout_marginStart="8dp"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_marginBottom="8dp"
+                            android:drawableLeft="@drawable/abc_vector_test"
+                            android:orientation="vertical"
+                            android:text="Back"
+                            android:textColor="@color/black"
+                            android:textSize="14sp"
+                            app:backgroundTint="#DAD7D7"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintHorizontal_bias="0.0"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent"
+                            app:layout_constraintVertical_bias="0.998" />
+
+
+                    </TableRow>
+
+                </TableLayout>
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/ok_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible">
+        <include layout="@layout/layout_ok" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/ng_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible">
+        <include layout="@layout/layout_ng" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/lock_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible">
+        <include layout="@layout/layout_lock" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/unlock_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible">
+        <include layout="@layout/layout_unlock" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/complete_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible">
+        <include layout="@layout/layout_complete" />
+    </FrameLayout>
+
+    <Spinner
+        android:id="@+id/spinnerScannerDevices"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:visibility="invisible"
+        tools:ignore="MissingConstraints" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
